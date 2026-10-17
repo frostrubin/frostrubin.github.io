@@ -7,16 +7,21 @@ category: rezepte
 
 Zutaten
 -------
-- 150g Butter
-- 130g Zucker
-- 3 Eier
-- 150g Mehl
-- 50g Speisestärke
-- 1/2 Päckchen Backpulver
-- 900g Äpfel
+- 180g Butter
+- 180g Zucker
+- 4 Eier
+- 300g Mehl
+- 100g Speisestärke
+- 1 Päckchen Backpulver
+- 4 bis 5 Äpfel
 
 Zubereitung
 -----------
-1. Den Backofen auf 180° vorheizen. Die Backform einfetten.
-2. Die Butter im Topf verflüssigen
-3. Alle Zutaten für den Teig mit dem Handrührgerät verrühren rühren. Geviertelte Äpfel in den Teig Drücken. Im Ofen (Mitte, Umluft 160°) ca. 35 Min. backen.
+1. Den Backofen auf 180° vorheizen.
+2. Die Backform einfetten.
+3. Die Butter im Topf verflüssigen
+4. Alle Zutaten für den Teig mit dem Handrührgerät verrühren rühren.
+5. Etwas Teig in die Form geben
+6. Geviertelte Äpfel in den Teig Drücken.
+7. Rest Teig darauf geben
+8. Im Ofen (Mitte, Umluft 160°) ca. 45 Min. backen.
